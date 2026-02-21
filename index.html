@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Musica</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#preferiti">Album preferiti</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#album">Miglior Album</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Sezione Album preferiti con cars-->
+
+    <section id="preferiti" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Album preferiti</h2>
+            <div class="row g-4">
+                <!--Card 1-->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/master.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Trash Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Master Of Puppets</h5>
+                            <p class="card-text"> Artista: Metallica</p>
+                            <small>Durata: 55 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/meteora.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Nu Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Meteora</h5>
+                            <p class="card-text"> Artista: Linkin Park</p>
+                            <small>Durata: 36 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/lie.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Rock</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">A Beautiful Lie</h5>
+                            <p class="card-text"> Artista: 30 Seconds To Mars</p>
+                            <small>Durata: 49 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/justice.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">...Andy Justice For All</h5>
+                            <p class="card-text"> Artista: Metallica</p>
+                            <small>Durata: 65 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/zero.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Rock</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">From Zero</h5>
+                            <p class="card-text"> Artista: Linkin Park</p>
+                            <small>Durata: 32 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/poison.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">The Poison</h5>
+                            <p class="card-text"> Artista: Bullet For My Valentine</p>
+                            <small>Durata: 53 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/ascendancy.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Ascendancy</h5>
+                            <p class="card-text"> Artista: Trivium</p>
+                            <small>Durata: 56 minuti</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative">
+                            <img class="card-img-top" src="img/monster.jpg" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Popular Monster</h5>
+                            <p class="card-text"> Artista: Falling In Reverse</p>
+                            <small>Durata: 37 minuti</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="album" class="mb-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Miglior album di sempre</h2>
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                    <div class="card h-100 shadow-lg">
+                        <div class="overflow-hidden position-relative ">
+                            <img class="card-img-left text-center position-center img-fluid" src="img/ride-grande.png" alt="">
+                            <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Metal</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Titolo: Ride The Lightning</h5>
+                            <p class="card-text mb-0"> Artista: Metallica</p>
+                            <p class="card-text">Durata: 65 minuti</p>
+                            <div class="row">
+                                <div class="col-12 col-md-6">
+                                    <h5 class="card-title">Brani</h5>
+                                    <ol class="list-group-numbered">
+                                        <li class="list-group-item">Fight Fire with Fire – 4:44</li>
+                                        <li class="list-group-item">Ride the Lightning – 6:37</li>
+                                        <li class="list-group-item">For Whom the Bell Tolls – 5:11</li>
+                                        <li class="list-group-item">Fade to Black – 6:55</li>
+                                        <li class="list-group-item">Trapped Under Ice – 4:04</li>
+                                        <li class="list-group-item">Escape – 4:24</li>
+                                        <li class="list-group-item">Creeping Death – 6:36</li>
+                                        <li class="list-group-item">The Call of Ktulu – 8:55</li>
+                                    </ol>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                <h5 class="card-title">Compositori</h5>
+                                <ol class="list-group-numbered">
+                                    <li class="list-group-item">James Hetfield</li>
+                                    <li class="list-group-item">Lars Urlich</li>
+                                    <li class="list-group-item">Cliff Burton</li>
+                                    <li class="list-group-item">Kirk Hammet</li>
+                                    <li class="list-group-item">Dave Mustain (Ex membro)</li>
+                                </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
